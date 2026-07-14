@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+langchain
+langchain-community
+langchain-chroma
+langchain-huggingface
+langchain-mistralai
+langchain-text-splitters
+langchain-core
+chromadb
+sentence-transformers
+pypdf
